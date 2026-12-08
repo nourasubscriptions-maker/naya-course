@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شخصيتك تتكلم بالذكاء الاصطناعي</title>
+<meta name="claude:search" content="صفحة بيع عربية لكورس «شخصيتك تتكلم بالذكاء الاصطناعي» من نايا: كورس مسجّل يعلّم تحويل صورة إلى شخصية بكسل تتكلم بصوتك. فيها فيديوهات شخصيات من الكورس، خطة الأقسام، الملفات اللي توصلك، أسئلة شائعة، وزر شراء يودّي لمتجر زد. تصميم وردي فاتح بخط عريض وكروت فيديو عمودية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+/* VOICE: warm, playful, confident — a creator selling her own course to friends.
+   IDEA: a phone-reel world: every proof is a vertical clip that really talks.
+   PICTURE: the hero reel in a phone frame, flanked by the four course characters.
+   COLOUR and TYPE: NAYA rose on blush paper, ink text; Lalezar titles, IBM Plex Sans Arabic body.
+   LAYOUT: single column of full-width bands; price + buy block at top, middle and end. */
+:root{color-scheme:light dark;--bg:light-dark(#fff6f9,#1b1418);--card:light-dark(#ffffff,#261c22);--ink:light-dark(#1d1519,#fbeef3);--mute:light-dark(#7b6670,#c9b3bd);--rose:#d63a5c;--pink:light-dark(#f792ad,#f07c9c);--blush:light-dark(#ffe3ec,#3a2530);--line:light-dark(#f3d3de,#3c2a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lalezar,"IBM Plex Sans Arabic",sans-serif;font-weight:400;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,46px)}h3{font-size:23px}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1120px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--rose);color:#fff;text-decoration:none;font-weight:700;font-size:17px;box-shadow:0 10px 24px -10px #d63a5c99;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top img{height:30px;display:block}.top .btn{min-height:44px;padding:0 20px;font-size:15px}
+</style>
+<header class="top"><img src="logo.png" alt="NAYA"><a class="btn buy" href="#">لشراء الكورس</a></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.05}
+.hero h1 em{font-style:normal;color:var(--rose)}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:26px 0 18px}
+.price b{font:400 52px/1 Lalezar,sans-serif;color:var(--rose)}.price s{color:var(--mute);font-size:20px}
+.tag{background:var(--blush);color:var(--rose);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700}
+.need{font-size:14.5px;color:var(--mute);margin-top:16px}
+.stage{position:relative;display:flex;justify-content:center}
+.phone{position:relative;width:min(300px,72vw);aspect-ratio:9/16;border-radius:34px;overflow:hidden;border:8px solid var(--ink);background:#000;box-shadow:0 30px 60px -24px #d63a5c80;z-index:1}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.snd{position:absolute;bottom:14px;inset-inline-start:50%;transform:translateX(50%);min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#fff;color:#1d1519;font:700 14px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;box-shadow:0 6px 18px #0004;white-space:nowrap}
+.float{position:absolute;width:112px;border-radius:22px;border:5px solid #fff;box-shadow:0 14px 30px -12px #0005;background:#fff}
+.f1{top:6%;right:-2%;rotate:8deg}.f2{bottom:8%;left:-2%;rotate:-7deg}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.stage{order:-1}.float{width:84px}}
+</style>
+<section class="band"><div class="in hero">
+  <div>
+    <span class="tag">كورس مسجّل · ساعة وحدة تقريبًا</span>
+    <h1 style="margin-top:14px">شخصيتك <em>تتكلم</em><br>بالذكاء الاصطناعي</h1>
+    <p class="lead">من صورة عادية… إلى شخصية بكسل تتكلم بصوتك، تحرّك فمها، ترمش، وتغيّر وضعيتها. أعلّمكم الطريقة كاملة خطوة بخطوة، بدون خبرة رسم وبدون برامج مونتاج.</p>
+    <div class="price"><b>٤٩ ر.س</b><s>٩٩ ر.س</s><span class="tag">سعر الإطلاق</span></div>
+    <a class="btn buy" href="#">لشراء الكورس</a>
+    <p class="need">تحتاج: جوالك، وساعة من وقتك، وثلاث أدوات بخططها المجانية غالبًا (Google Flow أو Gemini، وصوتك أو ElevenLabs، وClaude).</p>
+  </div>
+  <div class="stage">
+    <img class="float f1" src="pixel.jpg" alt="سارة بستايل البكسل">
+    <div class="phone"><video id="hv" src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline></video><button class="snd" data-v="hv">شغّل بالصوت</button></div>
+    <img class="float f2" src="real.jpg" alt="الصورة الحقيقية قبل التحويل">
+  </div>
+</div></section>
+
+<style>
+.chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:10px;display:flex;flex-direction:column}
+.ch .v{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#000}
+.ch video{width:100%;height:100%;object-fit:cover;display:block}
+.ch .snd{bottom:10px;font-size:13px;padding:0 14px}
+.ch h3{margin:12px 6px 2px}.ch p{margin:0 6px 6px;font-size:14.5px;color:var(--mute);line-height:1.6}
+@media(max-width:900px){.chars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" style="background:var(--blush)"><div class="in">
+  <h2>شخصيات سوّيناها بنفس طريقة الكورس</h2>
+  <p class="lead">كل وحدة منها تتكلم بصوتها. شغّلوا الصوت واسمعوا.</p>
+  <div class="chars" id="chars"></div>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px;counter-reset:s}
+.st{background:var(--card);border-radius:22px;padding:10px 10px 14px;border:1px solid var(--line);text-align:center}
+.st img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:#fff;display:block}
+.st b{display:block;margin-top:10px;font-size:15.5px}
+.mouths{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.mouths img{width:76px;height:76px;border-radius:18px;background:#fff;border:2px solid var(--line);object-fit:cover}
+.mouths span{color:var(--mute);font-size:14.5px}
+@media(max-width:700px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band"><div class="in">
+  <h2>من صورة… لشخصية تتكلم</h2>
+  <p class="lead">هذي سارة في الكورس. نبدأ من صورة حقيقية، ونطلع بمكتبة صور تسوّون منها فيديو جديد كل أسبوع بدون ما تصممون من جديد.</p>
+  <div class="flow">
+    <div class="st"><img src="real.jpg" alt=""><b>الصورة الحقيقية</b></div>
+    <div class="st"><img src="pixel.jpg" alt=""><b>شخصية بكسل</b></div>
+    <div class="st"><img src="wave.jpg" alt=""><b>وضعيات الجسم</b></div>
+    <div class="st"><img src="mouth.jpg" alt=""><b>أشكال الفم</b></div>
+  </div>
+  <div class="mouths"><img src="face_m1.png" alt=""><img src="face_m2.png" alt=""><img src="face_m3.png" alt=""><img src="face_m4.png" alt=""><img src="face_blink.png" alt=""><span>٤ أشكال فم + رمشة، وهي اللي تخلي الكلام يطلع طبيعي</span></div>
+</div></section>
+
+<style>
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.ba{position:relative;aspect-ratio:3/4;border-radius:28px;overflow:hidden;background:#fff;border:1px solid var(--line);user-select:none;touch-action:none;cursor:ew-resize}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.ba .top2{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:var(--rose)}
+.ba .knob{position:absolute;top:50%;left:var(--x,50%);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-weight:700;box-shadow:0 6px 16px #0003}
+.ba .lb{position:absolute;bottom:12px;background:#fffd;color:#1d1519;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700}
+.talk{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:22px;text-align:center}
+.talk .face{width:min(240px,60vw);aspect-ratio:1;border-radius:30px;background:#fff;border:3px solid var(--pink);display:block;margin:0 auto;object-fit:cover}
+.talk form{display:flex;gap:8px;margin-top:16px}
+.talk input{flex:1;min-height:48px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 18px;font:16px "IBM Plex Sans Arabic",sans-serif}
+.talk button{min-height:48px;border:0;border-radius:999px;background:var(--rose);color:#fff;font:700 15px "IBM Plex Sans Arabic",sans-serif;padding:0 20px;cursor:pointer}
+.talk .say{min-height:30px;margin-top:12px;font-weight:700;color:var(--rose)}
+.keys{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.keys button{background:var(--blush);color:var(--ink);min-height:44px;padding:0 16px}
+@media(max-width:760px){.play{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:var(--card)"><div class="in">
+  <h2>جرّبوها بأنفسكم</h2>
+  <p class="lead">اسحبوا الخط بين الصورة الحقيقية والبكسل، واكتبوا أي كلمة وشوفوا كيف أشكال الفم تخلّي الشخصية تتكلم.</p>
+  <div class="play" style="margin-top:28px">
+    <div class="ba" id="ba"><img src="real.jpg" alt="الصورة الحقيقية"><img class="top2" src="pixel.jpg" alt="شخصية البكسل"><div class="bar"></div><div class="knob">⇆</div><span class="lb" style="right:12px">بكسل</span><span class="lb" style="left:12px">حقيقية</span></div>
+    <div class="talk">
+      <img class="face" id="face" src="face_m1.png" alt="وجه الدلّة يتكلم">
+      <form id="tf"><input id="ti" maxlength="40" placeholder="اكتبوا كلمة… مثل: هلا والله" aria-label="كلمة تقولها الشخصية"><button>خلّها تتكلم</button></form>
+      <div class="say" id="say"></div>
+      <div class="keys"><button data-f="m1">مغلق</button><button data-f="m2">نص فتحة</button><button data-f="m3">مفتوح</button><button data-f="m4">مدوّر</button><button data-f="blink">رمشة</button></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.pl{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px}
+.pl i{flex:none;width:46px;height:46px;border-radius:14px;background:var(--rose);color:#fff;font:400 24px/46px Lalezar,sans-serif;text-align:center;font-style:normal}
+.pl b{display:block;font-size:17px}.pl span{color:var(--mute);font-size:14.5px}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.tl{border-radius:22px;padding:18px 20px;background:var(--blush)}
+.tl small{color:var(--rose);font-weight:700}.tl b{display:block;font-size:18px;margin:2px 0}.tl p{margin:0;font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.plan,.tools{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:var(--card)"><div class="in">
+  <h2>خطة الساعة: ٦ أقسام، كلها تطبيق</h2>
+  <div class="plan" id="plan"></div>
+  <h3 style="margin-top:40px">الأدوات: ثلاث بس، وبأقل اشتراك</h3>
+  <div class="tools">
+    <div class="tl"><small>التصميم</small><b>Google Flow أو Gemini</b><p>نرسم الشخصية ووضعياتها وأشكال الفم بالبرومبت. الخطة المجانية تكفي غالبًا للتجربة.</p></div>
+    <div class="tl"><small>الصوت</small><b>جوالك أو ElevenLabs</b><p>تسجّلون بصوتكم في مكان هادي مجانًا، أو تختارون صوت بالذكاء الاصطناعي.</p></div>
+    <div class="tl"><small>التحريك والدمج</small><b>Claude</b><p>يشيل الخلفيات، يحرّك الفم على الصوت، يركّب الكابشن ويصدّر الفيديو. يحتاج ميزة إنشاء الملفات وتشغيل الأكواد.</p></div>
+  </div>
+  <p class="need">حدود الخطط المجانية تتغير، فشيكوا عليها وقت التسجيل.</p>
+</div></section>
+
+<style>
+.get{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px}
+.gt{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px 10px 14px}
+.gt img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:12px;display:block;border:1px solid var(--line)}
+.gt b{display:block;margin-top:10px;font-size:15.5px}.gt span{font-size:13.5px;color:var(--mute);line-height:1.55;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{background:var(--blush);border-radius:999px;padding:8px 18px;font-weight:700;font-size:15px}
+@media(max-width:980px){.get{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.get{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band"><div class="in">
+  <h2>وش يوصلك مع الكورس؟</h2>
+  <div class="chips"><span>دورة مسجّلة تشوفونها بأي وقت</span><span>مفتوحة للأبد</span><span>تطبيق عملي خطوة بخطوة</span><span>كل الملفات بالعربي</span></div>
+  <div class="get" id="get"></div>
+</div></section>
+
+<style>
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.fit div{border-radius:24px;padding:22px 24px;background:var(--card);border:1px solid var(--line)}
+.fit ul{margin:10px 0 0;padding-inline-start:20px}.fit li{margin:6px 0}
+.fit .no{background:transparent}
+@media(max-width:700px){.fit{grid-template-columns:1fr}}
+</style>
+<section class="band" style="background:var(--blush)"><div class="in">
+  <h2>هل الكورس لك؟</h2>
+  <div class="fit">
+    <div><h3 style="color:var(--rose)">لك إذا…</h3><ul>
+      <li>تبي شخصية لحسابك أو مشروعك تتكلم بصوتك.</li>
+      <li>ما عندك خبرة رسم ولا مونتاج.</li>
+      <li>تبي تنشر محتوى كل أسبوع بدون ما تصمم من جديد.</li>
+      <li>تبي تطبّق قدامك وتطلع بنتيجة من أول مرة.</li></ul></div>
+    <div class="no"><h3>مو لك إذا…</h3><ul>
+      <li>تدوّر على أنيميشن ثلاثي الأبعاد أو حركة جسم كاملة؛ الكورس يعتمد على وضعيات ثابتة وأشكال فم.</li>
+      <li>ما تقدر تعطيه ساعة من وقتك للتطبيق.</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.faq{margin-top:22px;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:4px 20px}
+.faq summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px;list-style-position:inside}
+.faq p{margin:0 0 16px;color:var(--mute)}
+</style>
+<section class="band"><div class="in">
+  <h2>أسئلة تتكرر</h2>
+  <div class="faq" id="faq"></div>
+</div></section>
+
+<style>
+.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;background:var(--rose);color:#fff;border-radius:34px;padding:clamp(26px,5vw,54px);overflow:hidden}
+.end h2{color:#fff}.end p{margin:10px 0 0;opacity:.9}
+.end .price b{color:#fff}.end .price s{color:#ffd6e1}.end .tag{background:#fff;color:var(--rose)}
+.end .btn{background:#fff;color:var(--rose)}
+.end img{width:220px;display:block;margin-bottom:-60px}
+@media(max-width:700px){.end{grid-template-columns:1fr}.end img{width:160px;margin:0 auto -60px}}
+foot,footer{display:block;text-align:center;padding:36px 16px 48px;color:var(--mute);font-size:14px}
+</style>
+<section class="band" style="padding-top:0"><div class="in end">
+  <div>
+    <h2>جاهزين تخلون شخصيتكم تتكلم؟</h2>
+    <p>الكورس كامل مع حزمة الموارد، مفتوح لكم للأبد.</p>
+    <div class="price"><b>٤٩ ر.س</b><s>٩٩ ر.س</s><span class="tag">سعر الإطلاق</span></div>
+    <a class="btn buy" href="#">لشراء الكورس</a>
+  </div>
+  <img src="naya.png" alt="شخصية نايا">
+</div></section>
+
+<style>
+.mbar{position:fixed;inset-inline:12px;bottom:12px;z-index:9;display:none;align-items:center;justify-content:space-between;gap:10px;padding:8px 8px 8px 18px;border-radius:999px;background:var(--ink);color:var(--bg);box-shadow:0 10px 30px #0005;transform:translateY(140%);transition:transform .3s}
+.mbar.on{transform:none}.mbar b{font:400 22px Lalezar,sans-serif}.mbar .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:820px){.mbar{display:flex}footer{padding-bottom:110px}}
+.rv{opacity:0;translate:0 24px;transition:opacity .6s,translate .6s}.rv.in2{opacity:1;translate:0 0}
+</style>
+<div class="mbar" id="mbar"><span><b>٤٩ ر.س</b> <s style="opacity:.6">٩٩</s></span><a class="btn buy" href="#">لشراء الكورس</a></div>
+<footer>
+  <div>نايا جرافيك · <a href="https://www.instagram.com/naya.graphic/" style="color:var(--rose)">@naya.graphic</a></div>
+  <div style="margin-top:6px">الشراء والدفع يتمّون في متجر نايا على منصة زد.</div>
+  <div style="margin-top:6px;font-size:13px">Google Flow وGemini وElevenLabs وClaude علامات لأصحابها، والكورس مستقل وغير تابع لهم.</div>
+</footer>
+
+<script>
+{
+const ZID='https://emqbt2.zid.store/products/%D9%83%D9%88%D8%B1%D8%B3-%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%83-%D8%AA%D8%AA%D9%83%D9%84%D9%85-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AD%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF';
+for(const a of document.querySelectorAll('.buy')){a.href=ZID;a.target='_blank';a.rel='noopener'}
+
+const chars=[
+ ['sara','سارة','من صورة حقيقية لشخصية بكسل تتكلم، وهي مثال الكورس من أوله لآخره.'],
+ ['camel','جفول','جمل مرح بصوت خفيف، مولّد في Google Flow بنفس الطريقة.'],
+ ['grandpa','أبو فهد','الجد بصوته الثقيل، يرحّب ويقدّم القهوة.'],
+ ['dallah','الدلّة','حتى الدلّة تقدرون تخلونها تتكلم.']];
+document.getElementById('chars').innerHTML=chars.map(([k,n,d])=>`<div class="ch"><div class="v"><video id="v_${k}" src="${k}.mp4" poster="${k}.jpg" muted loop playsinline preload="metadata"></video><button class="snd" data-v="v_${k}">شغّل بالصوت</button></div><h3>${n}</h3><p>${d}</p></div>`).join('');
+
+const plan=[
+ ['المقدمة','النتيجة اللي بتطلعون فيها، والأدوات، وخطة الساعة.'],
+ ['تصميم الشخصية','في Gemini أو Google Flow، من صورتك أو صورة شخص موافق.'],
+ ['الوضعيات وأشكال الفم','ثمان وضعيات، وأشكال الفم والرمشة، وترتيب المكتبة.'],
+ ['السكربت والصوت','معادلة سكربت ٣٠ ثانية، وتسجيل الصوت بالجوال.'],
+ ['التحريك والدمج','في Claude: الفم يتحرك على الصوت، والكابشن، والتصدير.'],
+ ['التطبيق والنشر','تطبيق على شخصيات جاهزة، والنشر، والمواد الداعمة.']];
+document.getElementById('plan').innerHTML=plan.map(([t,d],i)=>`<div class="pl"><i>${'١٢٣٤٥٦'[i]}</i><div><b>${t}</b><span>${d}</span></div></div>`).join('');
+
+const get=[
+ ['booklet','كتيّب الكورس','مرجعكم بعد الكورس: كل خطوة مكتوبة قدامكم.'],
+ ['prompts','ملف البرومبتات','كل البرومبتات جاهزة للنسخ، ومعها الترجمة.'],
+ ['poses','ورقة الوضعيات وأشكال الفم','ورقة مرجعية تطبعونها وترجعون لها.'],
+ ['script','قالب السكربت','معادلة ٣٠ ثانية جاهزة للتعبئة، مع أمثلة.'],
+ ['apps','ملفات التطبيق','أربع شخصيات جاهزة تجرّبون عليها التحريك.']];
+document.getElementById('get').innerHTML=get.map(([k,t,d])=>`<div class="gt"><img src="pdf_${k}.jpg" alt="${t}" loading="lazy"><b>${t}</b><span>${d}</span></div>`).join('');
+
+const faq=[
+ ['الكورس مباشر ولا مسجّل؟','مسجّل، مدته ساعة تقريبًا، وتشوفونه بأي وقت. ويبقى مفتوح لكم للأبد.'],
+ ['أحتاج خبرة رسم أو مونتاج؟','لا. الشخصية تنرسم بالبرومبت، والتحريك والدمج يسويهم Claude.'],
+ ['الأدوات مدفوعة؟','الخطط المجانية تكفي غالبًا للتجربة، والصوت تقدرون تسجلونه بجوالكم مجانًا. Claude يحتاج ميزة إنشاء الملفات وتشغيل الأكواد، والحدود تتغير فشيكوا عليها وقت التسجيل.'],
+ ['لازم أستخدم صورتي؟','لا. كل واحد يطلع بشخصيته هو: من صورته، أو صورة شخص موافق.'],
+ ['وش بطلع فيه بالنهاية؟','فيديو ريلز ٣٠ ثانية فيه شخصيتك تتكلم بصوتك، تحرّك فمها، ترمش، وتغيّر وضعيتها، ومكتبة صور تسوّون منها فيديو جديد كل أسبوع.'],
+ ['كيف أشتري؟','اضغطوا زر «لشراء الكورس»، ويودّيكم لصفحة الكورس في متجر نايا على زد، وتكملون الدفع هناك.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.snd'); if(!b) return;
+  const v=document.getElementById(b.dataset.v);
+  for(const o of document.querySelectorAll('video')) if(o!==v){o.muted=true;const ob=document.querySelector(`.snd[data-v="${o.id}"]`);if(ob)ob.textContent='شغّل بالصوت'}
+  if(v.muted||v.paused){v.muted=false;v.currentTime=v===document.getElementById('hv')?v.currentTime:0;v.play().catch(()=>{});b.textContent='اكتم الصوت'}
+  else{v.muted=true;b.textContent='شغّل بالصوت'}
+});
+
+const ba=document.getElementById('ba');
+const setX=e=>{const r=ba.getBoundingClientRect();const x=Math.min(100,Math.max(0,(e.clientX-r.left)/r.width*100));ba.style.setProperty('--x',x+'%')};
+let drag=false;ba.addEventListener('pointerdown',e=>{drag=true;ba.setPointerCapture(e.pointerId);setX(e)});
+ba.addEventListener('pointermove',e=>{if(drag)setX(e)});ba.addEventListener('pointerup',()=>drag=false);
+ba.tabIndex=0;ba.addEventListener('keydown',e=>{const c=parseFloat(getComputedStyle(ba).getPropertyValue('--x'))||50;if(e.key==='ArrowLeft')ba.style.setProperty('--x',Math.max(0,c-5)+'%');if(e.key==='ArrowRight')ba.style.setProperty('--x',Math.min(100,c+5)+'%')});
+const face=document.getElementById('face');const F=k=>face.src='face_'+k+'.png';
+const map=ch=>/[اآأإى]/.test(ch)?'m3':/[وُ]/.test(ch)?'m4':/[مبف]/.test(ch)?'m1':/\s/.test(ch)?'m1':'m2';
+let timer=null;
+document.getElementById('tf').addEventListener('submit',e=>{e.preventDefault();
+  const t=(document.getElementById('ti').value||'هلا والله').trim().slice(0,40);
+  document.getElementById('say').textContent='«'+t+'»';clearInterval(timer);let i=0;const ch=[...t];
+  timer=setInterval(()=>{if(i>=ch.length){clearInterval(timer);F('m1');setTimeout(()=>{F('blink');setTimeout(()=>F('m1'),140)},300);return}F(map(ch[i++]))},110)});
+for(const b of document.querySelectorAll('.keys button'))b.addEventListener('click',()=>{clearInterval(timer);F(b.dataset.f)});
+const mbar=document.getElementById('mbar');const hero=document.querySelector('.hero');
+new IntersectionObserver(es=>{for(const x of es)mbar.classList.toggle('on',!x.isIntersecting)}).observe(hero);
+for(const el of document.querySelectorAll('.band h2,.ch,.st,.pl,.tl,.gt,.fit>div,.faq details'))el.classList.add('rv');
+const rio=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('in2');rio.unobserve(x.target)}},{threshold:.15});
+for(const el of document.querySelectorAll('.rv'))rio.observe(el);
+
+const io=new IntersectionObserver(es=>{for(const x of es){const v=x.target;if(x.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}},{threshold:.4});
+for(const v of document.querySelectorAll('.ch video')) io.observe(v);
+}
+</script>
+</body>
+</html>
