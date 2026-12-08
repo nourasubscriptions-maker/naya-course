@@ -26,8 +26,32 @@ a{color:inherit}
 .btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script src="gsap.min.js" defer></script>
+<script src="ScrollTrigger.min.js" defer></script>
+<script src="lenis.min.js" defer></script>
+<script src="fx.js" defer></script>
+<style>
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:var(--rose);pointer-events:none}
+#intro img{width:min(260px,50vw);filter:brightness(0) invert(1)}
+.prog{position:fixed;top:0;left:0;right:0;height:4px;background:var(--rose);transform-origin:right;transform:scaleX(0);z-index:20}
+.glow{position:fixed;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;background:radial-gradient(circle,#f792ad40,transparent 65%);pointer-events:none;z-index:0;top:0;left:0;display:none}
+@media(hover:hover){.glow{display:block}}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff70 50%,transparent 70%);transform:translateX(120%);animation:shine 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes shine{0%,60%{transform:translateX(120%)}100%{transform:translateX(-120%)}}
+.mq{overflow:hidden;background:var(--ink);color:var(--bg);padding:18px 0;margin:10px 0}html{overflow-x:clip}
+.mq div{display:flex;gap:42px;width:max-content;font:400 clamp(26px,4vw,40px)/1.1 Lalezar,sans-serif;animation:mq 26s linear infinite}
+.mq span:nth-child(even){color:var(--pink)}
+@keyframes mq{to{transform:translateX(50%)}}
+.ch,.gt{transition:transform .25s}
+.w{display:inline-block}
+@keyframes bob{50%{translate:0 -12px}}
+.float{animation:bob 4s ease-in-out infinite}.f2{animation-delay:-2s}
+@media (prefers-reduced-motion:reduce){#intro{display:none}}
+</style>
 </head>
 <body>
+<script>setTimeout(()=>{const i=document.getElementById("intro");if(i&&!window.gsap)i.remove()},2500)</script><div id="intro"><img src="logo.png" alt=""></div><div class="prog" id="prog"></div><div class="glow" id="glow"></div>
 
 <style>
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -67,6 +91,7 @@ a{color:inherit}
   </div>
 </div></section>
 
+<div class="mq" aria-hidden="true"><div><span>صورة</span><span>بكسل</span><span>وضعيات</span><span>أشكال الفم</span><span>رمشة</span><span>صوتك</span><span>تتكلم</span><span>صورة</span><span>بكسل</span><span>وضعيات</span><span>أشكال الفم</span><span>رمشة</span><span>صوتك</span><span>تتكلم</span><span>صورة</span><span>بكسل</span><span>وضعيات</span><span>أشكال الفم</span><span>رمشة</span><span>صوتك</span><span>تتكلم</span><span>صورة</span><span>بكسل</span><span>وضعيات</span><span>أشكال الفم</span><span>رمشة</span><span>صوتك</span><span>تتكلم</span></div></div>
 <style>
 .chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
 .ch{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:10px;display:flex;flex-direction:column}
@@ -228,7 +253,6 @@ foot,footer{display:block;text-align:center;padding:36px 16px 48px;color:var(--m
 .mbar{position:fixed;inset-inline:12px;bottom:12px;z-index:9;display:none;align-items:center;justify-content:space-between;gap:10px;padding:8px 8px 8px 18px;border-radius:999px;background:var(--ink);color:var(--bg);box-shadow:0 10px 30px #0005;transform:translateY(140%);transition:transform .3s}
 .mbar.on{transform:none}.mbar b{font:400 22px Lalezar,sans-serif}.mbar .btn{min-height:44px;padding:0 18px;font-size:15px}
 @media(max-width:820px){.mbar{display:flex}footer{padding-bottom:110px}}
-.rv{opacity:0;translate:0 24px;transition:opacity .6s,translate .6s}.rv.in2{opacity:1;translate:0 0}
 </style>
 <div class="mbar" id="mbar"><span><b>٤٩ ر.س</b> <s style="opacity:.6">٩٩</s></span><a class="btn buy" href="#">لشراء الكورس</a></div>
 <footer>
@@ -298,9 +322,7 @@ document.getElementById('tf').addEventListener('submit',e=>{e.preventDefault();
 for(const b of document.querySelectorAll('.keys button'))b.addEventListener('click',()=>{clearInterval(timer);F(b.dataset.f)});
 const mbar=document.getElementById('mbar');const hero=document.querySelector('.hero');
 new IntersectionObserver(es=>{for(const x of es)mbar.classList.toggle('on',!x.isIntersecting)}).observe(hero);
-for(const el of document.querySelectorAll('.band h2,.ch,.st,.pl,.tl,.gt,.fit>div,.faq details'))el.classList.add('rv');
-const rio=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){x.target.classList.add('in2');rio.unobserve(x.target)}},{threshold:.15});
-for(const el of document.querySelectorAll('.rv'))rio.observe(el);
+
 
 const io=new IntersectionObserver(es=>{for(const x of es){const v=x.target;if(x.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}},{threshold:.4});
 for(const v of document.querySelectorAll('.ch video')) io.observe(v);
