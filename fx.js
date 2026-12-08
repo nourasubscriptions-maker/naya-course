@@ -55,6 +55,7 @@ else {
   grp('.gt', { y: 40, opacity: 0 }, .08);
   grp('.fit > div', { y: 40, opacity: 0 }, .12);
   grp('.soon > div', { y: 40, opacity: 0 }, .12);
+  grp('.lk', { y: 30, opacity: 0 }, .05);
   grp('.faq details', { y: 20, opacity: 0 }, .05);
   gsap.from('.end', { y: 40, opacity: 0, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '.end', start: 'top 85%' } });
   gsap.from('.end img', { y: 80, opacity: 0, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: '.end', start: 'top 75%' } });
