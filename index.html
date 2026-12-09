@@ -81,12 +81,12 @@ a{color:inherit}
 </style>
 <section class="band"><div class="in hero">
   <div>
-    <span class="tag">كورس مسجّل · ساعة وحدة تقريبًا</span>
+    <span class="tag">كورس مسجّل · ربع ساعة مكثّفة</span>
     <h1 style="margin-top:14px">شخصيتك <em>تتكلم</em><br>بالذكاء الاصطناعي</h1>
     <p class="lead">من صورة عادية… إلى شخصية بكسل تتكلم بصوتك، تحرّك فمها، ترمش، وتغيّر وضعيتها. أعلّمكم الطريقة كاملة خطوة بخطوة، بدون خبرة رسم وبدون برامج مونتاج.</p>
     <div class="price"><b>٤٩ ر.س</b><s>٩٩ ر.س</s><span class="tag">سعر الإطلاق</span></div>
     <a class="btn buy" href="#">لشراء الكورس</a>
-    <p class="need">تحتاج: جوالك، وساعة من وقتك، وثلاث أدوات بخططها المجانية غالبًا (Google Flow أو Gemini، وصوتك أو ElevenLabs، وClaude).</p>
+    <p class="need">تحتاج: جوالك، وربع ساعة من وقتك، وثلاث أدوات بخططها المجانية غالبًا (Google Flow أو Gemini، وصوتك أو ElevenLabs، وClaude).</p>
   </div>
   <div class="stage">
     <img class="float f1" src="pixel.jpg" alt="سارة بستايل البكسل">
@@ -176,7 +176,7 @@ a{color:inherit}
 @media(max-width:760px){.plan,.tools{grid-template-columns:1fr}}
 </style>
 <section class="band" style="background:var(--card)"><div class="in">
-  <h2>خطة الساعة: ٦ أقسام، كلها تطبيق</h2>
+  <h2>خطة الكورس: ٦ أقسام، كلها تطبيق</h2>
   <div class="plan" id="plan"></div>
   <h3 style="margin-top:40px">الأدوات: ثلاث بس، وبأقل اشتراك</h3>
   <div class="tools">
@@ -219,7 +219,7 @@ a{color:inherit}
       <li>تبي تطبّق قدامك وتطلع بنتيجة من أول مرة.</li></ul></div>
     <div class="no"><h3>مو لك إذا…</h3><ul>
       <li>تدوّر على أنيميشن ثلاثي الأبعاد أو حركة جسم كاملة؛ الكورس يعتمد على وضعيات ثابتة وأشكال فم.</li>
-      <li>ما تقدر تعطيه ساعة من وقتك للتطبيق.</li></ul></div>
+      <li>ما تقدر تعطيه ربع ساعة من وقتك للتطبيق.</li></ul></div>
   </div>
 </div></section>
 
@@ -326,7 +326,7 @@ const chars=[
 document.getElementById('chars').innerHTML=chars.map(([k,n,d])=>`<div class="ch"><div class="v"><video id="v_${k}" src="${k}.mp4" poster="${k}.jpg" muted loop playsinline preload="metadata"></video><button class="snd" data-v="v_${k}">شغّل بالصوت</button></div><h3>${n}</h3><p>${d}</p></div>`).join('');
 
 const plan=[
- ['المقدمة','النتيجة اللي بتطلعون فيها، والأدوات، وخطة الساعة.'],
+ ['المقدمة','النتيجة اللي بتطلعون فيها، والأدوات، وخطة الكورس.'],
  ['تصميم الشخصية','في Gemini أو Google Flow، من صورتك أو صورة شخص موافق.'],
  ['الوضعيات وأشكال الفم','ثمان وضعيات، وأشكال الفم والرمشة، وترتيب المكتبة.'],
  ['السكربت والصوت','معادلة سكربت ٣٠ ثانية، وتسجيل الصوت بالجوال.'],
@@ -343,7 +343,7 @@ const get=[
 document.getElementById('get').innerHTML=get.map(([k,t,d])=>`<div class="gt"><img src="pdf_${k}.jpg" alt="${t}" loading="lazy"><b>${t}</b><span>${d}</span></div>`).join('');
 
 const faq=[
- ['الكورس مباشر ولا مسجّل؟','مسجّل، مدته ساعة تقريبًا، وتشوفونه بأي وقت. ويبقى مفتوح لكم للأبد.'],
+ ['الكورس مباشر ولا مسجّل؟','مسجّل، ربع ساعة مكثّفة، وتشوفونه بأي وقت. ويبقى مفتوح لكم للأبد.'],
  ['أحتاج خبرة رسم أو مونتاج؟','لا. الشخصية تنرسم بالبرومبت، والتحريك والدمج يسويهم Claude.'],
  ['الأدوات مدفوعة؟','الخطط المجانية تكفي غالبًا للتجربة، والصوت تقدرون تسجلونه بجوالكم مجانًا. Claude يحتاج ميزة إنشاء الملفات وتشغيل الأكواد، والحدود تتغير فشيكوا عليها وقت التسجيل.'],
  ['لازم أستخدم صورتي؟','لا. كل واحد يطلع بشخصيته هو: من صورته، أو صورة شخص موافق.'],
