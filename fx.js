@@ -24,7 +24,7 @@ else {
     .from('.top', { y: -80, opacity: 0, duration: .8 }, '-=.5')
     .from('.hero .tag', { y: 20, opacity: 0, duration: .6 }, '-=.6')
     .from('.hero h1 .w', { yPercent: 60, opacity: 0, filter: 'blur(4px)', stagger: .06, duration: .8 }, '-=.5')
-    .from('.hero .lead, .hero .price, .hero .btn, .hero .need', { y: 30, opacity: 0, stagger: .1, duration: .8 }, '-=.7')
+    .from('.hero .lead, .hero .price, .hero .need', { y: 30, opacity: 0, stagger: .1, duration: .8 }, '-=.7')
     .from('.phone', { rotateY: -18, y: 60, opacity: 0, duration: 1, transformPerspective: 1000 }, '-=1.2')
     .from('.float', { scale: .6, opacity: 0, stagger: .12, duration: .7, ease: 'back.out(1.4)' }, '-=.8');
 
@@ -83,13 +83,6 @@ else {
         c.style.transform = `perspective(700px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg) translateY(-4px)`;
       });
       c.addEventListener('pointerleave', () => c.style.transform = '');
-    }
-    for (const b of document.querySelectorAll('.btn:not(.fab .btn)')) {
-      b.addEventListener('pointermove', e => {
-        const r = b.getBoundingClientRect();
-        gsap.to(b, { x: (e.clientX - r.left - r.width / 2) * .12, y: (e.clientY - r.top - r.height / 2) * .18, duration: .4 });
-      });
-      b.addEventListener('pointerleave', () => gsap.to(b, { x: 0, y: 0, duration: .6, ease: 'power3.out' }));
     }
   }
 }
