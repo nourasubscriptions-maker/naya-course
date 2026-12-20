@@ -5,7 +5,7 @@ if (!window.gsap || reduce) { intro && intro.remove(); }
 else {
   gsap.registerPlugin(ScrollTrigger);
   try {
-    const lenis = new Lenis({ lerp: .12, smoothWheel: true, wheelMultiplier: .9 });
+    const lenis = new Lenis({ lerp: .12, smoothWheel: true, wheelMultiplier: .9 }); window.__lenis = lenis;
     lenis.on('scroll', ScrollTrigger.update);
     gsap.ticker.add(t => lenis.raf(t * 1000));
     gsap.ticker.lagSmoothing(0);
